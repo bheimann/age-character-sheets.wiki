@@ -11,5 +11,5 @@
 * Social Class
 ** Background
 * Class
-** Class Specific Choices
+* * Class Specific Choices
 
