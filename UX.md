@@ -7,9 +7,9 @@
 ## New Character
 * Abilities
 * Race
-** Name
+*; Name
 * Social Class
-** Background
+*: Background
 * Class
 ** Class Specific Choices
 
